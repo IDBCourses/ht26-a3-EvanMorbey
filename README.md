@@ -1,13 +1,13 @@
 # My instrument
 
 **Play it here:** <!-- Paste your GitHub Pages link here, e.g. https://idbcourses.github.io/your-repo-name/ -->
-
+https://github.com/IDBCourses/ht26-a3-EvanMorbey.git
 **Name:** <!-- Your name and MAU ID -->
-
+Ewan Morley as3071
 <!-- One or two sentences: what kind of instrument is it, and what is it like to play? -->
 
 ## How to play
-
+You have 7 red balls, hold and drag. When dragged to left low octave plays, when dragged to right high octave is played. depending on the speed the pointer is moved a detune effect is added.
 <!-- Fill in the table with a row for everything the player can do with the pointer: clicking, moving slowly or fast, moving in circles, holding still... Say what happens to the sound and to the shapes. If you added keys, give them rows too. -->
 
 | When you...  | The sound...                         | The shapes... |
