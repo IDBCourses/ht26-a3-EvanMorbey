@@ -9,7 +9,7 @@ Ewan James Morley <!-- Your name and MAU ID --> as3071
 This is a pino like synth, it doesn't sound very great and doesn't hold much merit as an instument. It detunes the note thats played by moving the pointer so it is good for leanring what a detune funtion actually does.
 
 ## How to play
-
+You have 7 red balls, hold and drag. When dragged to left low octave plays, when dragged to right high octave is played. depending on the speed the pointer is moved a detune effect is added.
 <!-- Fill in the table with a row for everything the player can do with the pointer: clicking, moving slowly or fast, moving in circles, holding still... Say what happens to the sound and to the shapes. If you added keys, give them rows too. -->
 
 | When you...          | The sound...                                                                                                                                                     The shapes...                                                 |
