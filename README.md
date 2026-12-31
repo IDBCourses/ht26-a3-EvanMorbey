@@ -14,14 +14,14 @@ You have 7 red balls, hold and drag. When dragged to left low octave plays, when
 
 <!-- Fill in the table with a row for everything the player can do with the pointer: clicking, moving slowly or fast, moving in circles, holding still... Say what happens to the sound and to the shapes. If you added keys, give them rows too. -->
 
-| When you...          | The sound...                                                                                                                                                     | The shapes...
+| When you...          | The sound...                                                                                                                                                     | The shapes...                                                 |
 | -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
-| Click on a circle    | a note single mote plays                                                                                                                                         | chages to blue                                                |
+| Click on a circle    | A single note plays                                                                                                                                              | chages to blue                                                |
 | Hold the cirlce      | A continuous note plays                                                                                                                                          | changes to blue for as long as the circle is held             |
 | Drag cirlce to left  | A continous note plays and the octave is lowered the octave changes depending on where the cirlce is on the x axis                                               | move with pointer for as long as cirlce is held               |
 | Drag circle to right | A continous note plays and the octave is increased the octave changes depending on where the cirlce is on the x axis                                             | move with pointer for as long as cirle is held                |
-| pointer up           | The note stops playing                                                                                                                                           | snaps back to it's "home position"                            |
-| drag the cirle       | The note played is detuned, the detune value is dependant on how quickly the pointer is moved, if the pointer moves quickly the detune value is high, vice versa | moves with pointer, the detune value doesn't affect the shape |
+| Pointer up           | The note stops playing                                                                                                                                           | snaps back to it's "home position"                            |
+| Drag the cirle       | The note played is detuned, the detune value is dependant on how quickly the pointer is moved, if the pointer moves quickly the detune value is high, vice versa | moves with pointer, the detune value doesn't affect the shape |
 
 <!-- Anything else a player needs to know: how to get started, a good thing to try first. -->
 
