@@ -1,23 +1,29 @@
 # My instrument
 
-**Play it here:** <!-- Paste your GitHub Pages link here, e.g. https://idbcourses.github.io/your-repo-name/ -->
+**Play it here:** https://idbcourses.github.io/ht26-a3-EvanMorbey/
 
-**Name:** <!-- Your name and MAU ID -->
+Ewan James Morley <!-- Your name and MAU ID --> as3071
 
 <!-- One or two sentences: what kind of instrument is it, and what is it like to play? -->
+
+This is a pino like synth, it doesn't sound very great and doesn't hold much merit as an instument. It detunes the note thats played by moving the pointer so it is good for leanring what a detune funtion actually does.
 
 ## How to play
 
 <!-- Fill in the table with a row for everything the player can do with the pointer: clicking, moving slowly or fast, moving in circles, holding still... Say what happens to the sound and to the shapes. If you added keys, give them rows too. -->
 
-| When you...  | The sound...                         | The shapes... |
-| ------------ | ------------------------------------ | ------------- |
-| Click or tap | Plays a C4 (the example: replace it) | Nothing yet   |
-|              |                                      |               |
+| When you...          | The sound...                                                                                                                                                     The shapes...                                                 |
+| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| Click on a circle    | a note single mote plays                                                                                                                                         | chages to blue                                                |
+| Hold the cirlce      | A continuous note plays                                                                                                                                          | changes to blue for as long as the circle is held             |
+| Drag cirlce to left  | A continous note plays and the octave is lowered the octave changes depending on where the cirlce is on the x axis                                               | move with pointer for as long as cirlce is held               |
+| Drag circle to right | A continous note plays and the octave is increased the octave changes depending on where the cirlce is on the x axis                                             | move with pointer for as long as cirle is held                |
+| pointer up           | The note stops playing                                                                                                                                           | snaps back to it's "home positiom"                            |
+| drag the cirle       | The note played is detuned, the detune value is dependant on how quickly the pointer is moved, if the pointer moves quickly the detune value is high, vice versa | moves with pointer, the detune value doesn't affect the shape |
 
 <!-- Anything else a player needs to know: how to get started, a good thing to try first. -->
 
----
+## There are 7 cirlces. each circle coresponds to a note that con be played. The note order coresponds to the notes on a piano, starting at C and ending in B (C,D,E,F,G,A,B)
 
 ## About this assignment
 
