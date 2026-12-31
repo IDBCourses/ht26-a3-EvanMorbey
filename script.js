@@ -21,12 +21,11 @@
  * Tone.js documentation: https://tonejs.github.io/docs/15.1.22/
  */
 
-import { createShape } from "./shape.js";
+
 
 // ---------- Settings ----------
 // Settings variables should contain all of the "fixed" parts of your programs
 // For example: which notes you can play, how fast things move, the tempo.
-const note = "C4"; // the note played when the pointer goes down
 
 // ---------- State ----------
 // State variables are the parts of your program that change over time.
